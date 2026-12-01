@@ -1,7 +1,17 @@
-"assets": {
-    "directory": "./static",
-    "binding": "ASSETS",
-    "run_worker_first": [
-        "/api/*"
-    ]
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+
+    "name": "thabas-it-solutions",
+
+    "main": "./src/index.js",
+
+    "compatibility_date": "2026-12-01",
+
+    "assets": {
+        "directory": "./public",
+        "binding": "ASSETS",
+        "run_worker_first": [
+            "/api/*"
+        ]
+    }
 }
